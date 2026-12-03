@@ -11,7 +11,7 @@
 | ۳ | Planning | [تحلیل امکان‌سنجی](specification/03-feasibility.md) | ✅ تکمیل |
 | ۴ | Planning | [منشور پروژه](specification/04-project-charter.md) | ✅ تکمیل |
 | ۵ | Analysis | نیازمندی‌های غیرعملیاتی | ⬜ آینده |
-| ۶ | Analysis | مدل Use Case | ⬜ آینده |
+| ۶ | Analysis | مدل Use Case: [نمودار](specification/05-use-case-diagram.md) و [سناریوها](specification/06-use-case-scenarios.md) | ✅ تکمیل |
 | ۷ | Analysis | مدل داده (ERD) و نرمال‌سازی | ⬜ آینده |
 | ۸ | Design | معماری سیستم | ⬜ آینده |
 | ۹ | Design | طراحی رابط کاربری | ⬜ آینده |
